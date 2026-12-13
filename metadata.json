@@ -1,0 +1,6 @@
+{
+  "name": "نظام إدارة ميناء عدن الذكي - Aden Port Management System",
+  "description": "البوابة البحرية الرسمية ونظام إدارة العمليات الملاحية لميناء عدن - اليمن: حركة السفن الحية، تتبع الحاويات، حاسبة التعرفة والأرضيات، والتعاميم الجمركية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
